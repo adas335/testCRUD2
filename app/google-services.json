@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "141456476977",
+    "firebase_url": "https://testcrud-7cb68-default-rtdb.firebaseio.com",
+    "project_id": "testcrud-7cb68",
+    "storage_bucket": "testcrud-7cb68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141456476977:android:ffb45648296516038cfe10",
+        "android_client_info": {
+          "package_name": "com.example.testcrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfKCBplJjJ6qMq6TqtcPVrHZEcR1xm_1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
